@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Shan (Sinkear) — Learn, unlearn, relearn. Building open-source AI agents, model gateways, and DeepSeek Harness tooling." width="100%">
+  <img src="./assets/banner.svg" alt="Shan (Sinkear) — Learn, unlearn, relearn. Building open-source AI agents, model gateways, and DeepSeek Harness tooling." width="100%">
 </p>
 
 <h2 align="center">Hi there 👋, I'm Shan · Sinkear</h2>
