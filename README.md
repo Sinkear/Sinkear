@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Shan (Sinkear) — a learnable person, building open-source AI agents, model gateways, and DeepSeek Harness tooling" width="100%">
+  <img src="./assets/header.svg" alt="Shan (Sinkear) — Learn, unlearn, relearn. Building open-source AI agents, model gateways, and DeepSeek Harness tooling." width="100%">
 </p>
 
 <h2 align="center">Hi there 👋, I'm Shan · Sinkear</h2>
@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <em>A learnable person, building open-source AI agents, model gateways, and DeepSeek Harness tooling.</em><br>
+  <em>Learn, unlearn, relearn. Building open-source AI agents, model gateways, and DeepSeek Harness tooling.</em><br>
   <sub>一个喜欢把想法做成可复用工具的开发者 · 广州</sub>
 </p>
 
