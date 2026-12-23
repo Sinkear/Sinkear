@@ -21,9 +21,9 @@ I'm **Shan** ([Sinkear](https://github.com/Sinkear)), a developer in Guangzhou w
 
 ## 🛠 项目 · Projects
 
+- **WorkLoop** *(in private development)* — A self-hosted, graph-driven AI workflow OS for multi-agent orchestration: goals compile into versioned graphs, coding agents execute them, and workflow RSI turns execution graphs into structural findings and graph patches. Go + Next.js, ACP/MCP, SQLite.
 - **[pstack for DSH](https://github.com/Sinkear/pstack-for-dsh)** — An unofficial port of [pstack](https://github.com/cursor/plugins/tree/main/pstack)'s rigorous agent workflows to DeepSeek Harness: **56 skills**, **22 playbooks**, **24 principles**, the `/poteto-mode` router, a reusable prompt bar, and the `pstack_subagent` tool. Published on npm as [`pstack-for-dsh`](https://www.npmjs.com/package/pstack-for-dsh), listed in the Awesome DSH Plugin catalog, with a [DSH quickstart](https://github.com/Sinkear/pstack-for-dsh/blob/main/docs/quickstart.md). MIT; unofficial, not affiliated with Cursor or Lauren Tan.
 - **[Awesome DSH Plugin](https://awesome-dsh-plugin.com)** — A curated, continuously audited catalog of DeepSeek Harness plugins ([source](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin)); I contribute entries for the plugins I build, including pstack for DSH.
-- **WorkLoop** *(in private development)* — A self-hosted, graph-driven AI workflow OS for multi-agent orchestration: goals compile into versioned graphs, coding agents execute them, and workflow RSI turns execution graphs into structural findings and graph patches. Go + Next.js, ACP/MCP, SQLite.
 
 ## 🧭 关注 · What I work on
 
